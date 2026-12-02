@@ -8,6 +8,7 @@ soong_namespace {
         "vendor/qcom/common/vendor/display/5.4",
         "vendor/qcom/common/vendor/qseecomd-legacy",
         "vendor/qcom/common/vendor/qseecomd",
+        "vendor/motorola/sm6375-common",
     ],
 }
 
